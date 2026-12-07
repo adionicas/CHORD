@@ -223,6 +223,11 @@ CHORD requires at least:
 > in pediatric mild traumatic brain injury: a CARE4Kids study.
 > *ResearchSquare* [Preprint]. 2026. doi:10.21203/rs.3.rs-9418750
 
+> Onicas AI, Keleher F, Dennis EL. CHORD: A browser-based tool for transparent and standardized assessment
+> of multisite harmonization in neuroimaging [Poster]. Poster presented at OHBM 2026, the 32nd Annual Meeting
+> of the Organization for Human Brain Mapping, Bordeaux, France.
+> *F1000Research*. 2026. doi:10.7490/f1000research.1120690.1 (https://f1000research.com/posters/15-1641)
+
 ---
 
 ## License
