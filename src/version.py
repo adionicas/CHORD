@@ -11,7 +11,7 @@ report gives VERSION only.
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERSION = "2026.11.02"
+VERSION = "2026.12.11"
 ROOT = Path(__file__).resolve().parents[1]
 
 
