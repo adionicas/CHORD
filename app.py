@@ -13,7 +13,7 @@ import plotly.express as px
 from plotly.subplots import make_subplots
 
 from src.naming    import measure_keys, natural_sorted
-from src.version   import version_text
+from src.version   import version_text, VERSION
 import src.harmonize as _harm_mod
 from src.harmonize import (run_combat, run_combat_grouped, run_combat_per_feature,
                            run_combat_by_missing_pattern, run_combat_with_imputation,
@@ -57,6 +57,12 @@ st.markdown("""
   </div>
 </div>
 """, unsafe_allow_html=True)
+
+# the development version says so at the top of every page (11 December 2026: a stable and a development version)
+if VERSION.endswith("-dev"):
+    st.warning("**Development version of CHORD.** It contains harmonization methods and evaluation options "
+               "that are still being tested. For results to be reported, use the stable version "
+               "(branch `stable` on GitHub).")
 
 with st.sidebar:
     st.header("About")
